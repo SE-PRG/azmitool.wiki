@@ -4,9 +4,9 @@ Azure Manage Identity tool, shortly `azmi` simplifies authentication inside Azur
 
 ## Usage
 
-`azmi command [arguments]` 
+`azmi subcommand [arguments]` 
 
-## List of commands
+## List of subcommands
 - `gettoken [--endpoint <string>]` - Obtain Azure authorization token.
 - `getblob --blob <string> --file <string>` - Download storage account blob to local file.
 - `setblob --file <string> --container <string>` - Write local file to storage account blob.
